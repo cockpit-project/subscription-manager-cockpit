@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import { createRequire } from 'node:module';
 import os from 'node:os';
+import path from 'node:path';
 import process from 'node:process';
 
 import { sassPlugin } from 'esbuild-sass-plugin';
@@ -13,6 +14,7 @@ import { cockpitRsyncEsbuildPlugin } from './pkg/lib/cockpit-rsync-plugin.js';
 import { cleanPlugin } from './pkg/lib/esbuild-cleanup-plugin.js';
 import { cockpitCompressPlugin } from './pkg/lib/esbuild-compress-plugin.js';
 
+const srcdir = import.meta.dirname;
 const useWasm = os.arch() !== 'x64';
 
 const esbuild = await (async () => {
@@ -33,16 +35,18 @@ const esbuild = await (async () => {
 
 const production = process.env.NODE_ENV === 'production';
 /* List of directories to use when resolving import statements */
-const nodePaths = ['pkg/lib'];
-const outdir = 'dist';
+const nodePaths = [`${srcdir}/pkg/lib`];
 
 // Obtain package name from package.json
-const packageJson = JSON.parse(fs.readFileSync('package.json'));
+const packageJson = JSON.parse(fs.readFileSync(`${srcdir}/package.json`));
 
 const parser = (await import('argparse')).default.ArgumentParser();
+parser.add_argument('-o', '--outdir', { help: "base output directory", default: ".", metavar: "DIR" });
 parser.add_argument('-r', '--rsync', { help: "rsync bundles to ssh target after build", metavar: "HOST" });
 parser.add_argument('-w', '--watch', { action: 'store_true', help: "Enable watch mode", default: process.env.ESBUILD_WATCH === "true" });
 const args = parser.parse_args();
+
+const outdir = path.join(args.outdir, 'dist');
 
 if (args.rsync)
     process.env.RSYNC = args.rsync;
@@ -69,7 +73,7 @@ function notifyEndPlugin() {
 const context = await esbuild.context({
     ...!production ? { sourcemap: "linked" } : {},
     bundle: true,
-    entryPoints: ["./src/index.js"],
+    entryPoints: [`${srcdir}/src/index.js`],
     external: ['*.woff', '*.woff2', '*.jpg', '*.svg', '../../assets*'], // Allow external font files which live in ../../static/fonts
     legalComments: 'external', // Move all legal comments to a .LEGAL.txt file
     loader: { ".js": "jsx" },
@@ -86,22 +90,21 @@ const context = await esbuild.context({
             name: 'copy-assets',
             setup(build) {
                 build.onEnd(() => {
-                    fs.copyFileSync('./src/manifest.json', './dist/manifest.json');
-                    fs.copyFileSync('./src/index.html', './dist/index.html');
+                    fs.copyFileSync(`${srcdir}/src/manifest.json`, `${outdir}/manifest.json`);
+                    fs.copyFileSync(`${srcdir}/src/index.html`, `${outdir}/index.html`);
                 });
             }
         },
 
         sassPlugin({
-            loadPaths: [...nodePaths, 'node_modules'],
+            loadPaths: [...nodePaths, `${srcdir}/node_modules`],
             filter: /\.scss/,
             quietDeps: true,
             silenceDeprecations: [
                 "if-function" // https://github.com/patternfly/patternfly/issues/8077
             ],
         }),
-        cockpitPoEsbuildPlugin(),
-
+        cockpitPoEsbuildPlugin({ podir: `${srcdir}/po` }),
         ...production ? [cockpitCompressPlugin()] : [],
         cockpitRsyncEsbuildPlugin({ dest: packageJson.name }),
 
@@ -114,19 +117,20 @@ try {
 
     // skip metafile and runtime module calculation in watch mode
     if (!args.watch) {
-        fs.writeFileSync('metafile.json', JSON.stringify(result.metafile));
+        fs.writeFileSync(`${args.outdir}/metafile.json`, JSON.stringify(result.metafile));
 
         // Extract bundled npm packages for dependency tracking
         const bundledPackages = new Set();
         for (const inputPath of Object.keys(result.metafile.inputs)) {
+            const rel = path.relative(srcdir, inputPath);
             // Match paths like node_modules/package-name/ or node_modules/@scope/package-name/
-            const match = inputPath.match(/^node_modules\/(@[^/]+\/[^/]+|[^/]+)\//);
+            const match = rel.match(/^node_modules\/(@[^/]+\/[^/]+|[^/]+)\//);
             if (match)
                 bundledPackages.add(match[1]);
         }
 
         // Look up versions from package-lock.json and output simple format
-        const packageLock = JSON.parse(fs.readFileSync('package-lock.json', 'utf8'));
+        const packageLock = JSON.parse(fs.readFileSync(`${srcdir}/package-lock.json`, 'utf8'));
         const deps = [];
         for (const pkgName of Array.from(bundledPackages).sort()) {
             const lockKey = `node_modules/${pkgName}`;
@@ -136,7 +140,7 @@ try {
             else
                 console.error(`Warning: Could not find version for ${pkgName}`);
         }
-        fs.writeFileSync('runtime-npm-modules.txt', deps.join('\n') + '\n');
+        fs.writeFileSync(`${args.outdir}/runtime-npm-modules.txt`, deps.join('\n') + '\n');
     }
 } catch (e) {
     if (!args.watch)
