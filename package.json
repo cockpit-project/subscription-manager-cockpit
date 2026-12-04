@@ -14,6 +14,7 @@
     "eslint:fix": "eslint --fix --ext .jsx --ext .js src/"
   },
   "devDependencies": {
+    "esbuild": "0.28.2",
     "esbuild-wasm": "0.28.2",
     "eslint": "8.57.1",
     "eslint-config-standard": "17.1.0",
@@ -37,7 +38,6 @@
     "@patternfly/react-tokens": "6.7.0",
     "argparse": "3.0.4",
     "esbuild-sass-plugin": "3.7.0",
-    "esbuild": "0.28.2",
     "gettext-parser": "10.0.0"
   },
   "engines": {
