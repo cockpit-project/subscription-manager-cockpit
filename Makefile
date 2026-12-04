@@ -52,6 +52,7 @@ all: $(DIST_TEST)
 COCKPIT_REPO_FILES = \
 	pkg/lib \
 	test/common \
+	tools/node-archive \
 	tools/node-modules \
 	$(NULL)
 
@@ -170,7 +171,7 @@ $(TARFILE): $(DIST_TEST) $(SPEC)
 		dist/
 
 $(NODE_CACHE): $(NODE_MODULES_TEST)
-	tools/node-modules runtime-tar $(NODE_CACHE)
+	XZ_OPT=$${XZ_OPT--e} tools/node-archive --check-arch-independent --xz -o '$@'
 
 node-cache: $(NODE_CACHE)
 
