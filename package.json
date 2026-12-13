@@ -38,7 +38,7 @@
     "@patternfly/react-tokens": "6.7.0",
     "argparse": "3.0.4",
     "esbuild-sass-plugin": "3.7.0",
-    "gettext-parser": "10.0.0"
+    "gettext-parser": "10.0.1"
   },
   "engines": {
     "npm": "*"
