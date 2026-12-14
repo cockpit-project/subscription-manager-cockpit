@@ -621,23 +621,6 @@ client.readConfig = function() {
     });
 };
 
-client.toArray = obj => {
-    /*
-        checks if object passed in is an iterable or not
-        see https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols
-        for more info
-         */
-    if (obj == null) {
-        return [];
-    }
-    if (typeof obj === 'string') {
-        return [obj];
-    }
-    if (typeof obj[Symbol.iterator] === 'function') {
-        return Array.from(obj);
-    }
-};
-
 const detectInsights = () => {
     return cockpit.script("type insights-client", { err: "ignore" }).then(
         () => { client.insightsAvailable = true })
