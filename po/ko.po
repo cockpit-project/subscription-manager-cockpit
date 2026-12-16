@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rhsm\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 12:09+0000\n"
+"POT-Creation-Date: 2026-12-14 18:00+0000\n"
 "PO-Revision-Date: 2026-05-22 07:01+0000\n"
 "Last-Translator: 김인수 <simmon@nplob.com>\n"
 "Language-Team: Korean <https://translate.fedoraproject.org/projects/cockpit/"
@@ -29,185 +29,11 @@ msgstr ""
 msgid "Subscriptions"
 msgstr "서브스크립션"
 
-#: src/subscriptions-view.jsx:39 src/subscriptions-view.jsx:119
-msgid "Product name"
-msgstr "제품 이름"
-
 # translation auto-copied from project subscription-manager, version 1.11.X, document keys
-#: src/subscriptions-view.jsx:53
-msgid "Subscribed"
-msgstr "등록됨"
-
-# translation auto-copied from project subscription-manager, version 1.11.X, document keys
-#: src/subscriptions-view.jsx:57
-msgid "Partially subscribed"
-msgstr "부분적으로 등록됨"
-
-# translation auto-copied from project subscription-manager, version 1.11.X, document keys
-#: src/subscriptions-view.jsx:59
-msgid "Partially subscribed ($0)"
-msgstr "부분적으로 등록됨 ($0)"
-
-# translation auto-copied from project subscription-manager, version 1.11.X, document keys
-#: src/subscriptions-view.jsx:63
-msgid "Not subscribed"
-msgstr "등록되지 않음"
-
-# translation auto-copied from project subscription-manager, version 1.11.X, document keys
-#: src/subscriptions-view.jsx:65
-msgid "Not subscribed ($0)"
-msgstr "등록되지 않음 ($0)"
-
-# translation auto-copied from project subscription-manager, version 1.11.X, document keys
-#: src/subscriptions-view.jsx:70
-msgid "Unknown status"
-msgstr "알 수 없는 상태"
-
-# translation auto-copied from project subscription-manager, version 1.11.X, document keys
-#: src/subscriptions-view.jsx:75 src/subscriptions-view.jsx:81
-#: src/subscriptions-client.js:34
+#: src/subscriptions-client.js:34 src/subscriptions-view.jsx:75
+#: src/subscriptions-view.jsx:81
 msgid "Unknown"
 msgstr "알 수 없음"
-
-#: src/subscriptions-view.jsx:123
-msgid "Product ID"
-msgstr "제품 ID"
-
-# translation auto-copied from project subscription-manager, version 1.11.X, document keys
-#: src/subscriptions-view.jsx:127
-msgid "Version"
-msgstr "버전"
-
-# translation auto-copied from project subscription-manager, version 1.11.X, document keys
-#: src/subscriptions-view.jsx:131
-msgid "Arch"
-msgstr "구조"
-
-# translation auto-copied from project subscription-manager, version 1.11.X, document keys
-#: src/subscriptions-view.jsx:139 src/subscriptions-view.jsx:324
-msgid "Status"
-msgstr "상태"
-
-#: src/subscriptions-view.jsx:143
-msgid "Starts"
-msgstr "시작"
-
-#: src/subscriptions-view.jsx:147
-msgid "Ends"
-msgstr "종료"
-
-#: src/subscriptions-view.jsx:170 src/subscriptions-view.jsx:173
-msgid "Installed products"
-msgstr "설치된 제품"
-
-# translation auto-copied from project subscription-manager, version 1.11.X, document keys
-#: src/subscriptions-view.jsx:176
-msgid "No installed products detected"
-msgstr "설치된 제품이 감지되지 않았습니다"
-
-# translation auto-copied from project subscription-manager, version 1.11.X, document keys
-#: src/subscriptions-view.jsx:253
-msgid "Service level"
-msgstr "서버스 수준"
-
-# translation auto-copied from project subscription-manager, version 1.11.X, document keys
-#: src/subscriptions-view.jsx:258
-msgid "Usage"
-msgstr "사용법"
-
-#: src/subscriptions-view.jsx:263
-msgid "Role"
-msgstr "역할"
-
-#: src/subscriptions-view.jsx:268
-msgid "Add-ons"
-msgstr "애드온"
-
-#: src/subscriptions-view.jsx:278
-msgid "No system purpose attributes set"
-msgstr "시스템 목적 속성이 설정되지 않았습니다"
-
-#: src/subscriptions-view.jsx:287
-msgid "System purpose"
-msgstr "시스템 목적"
-
-# translation auto-copied from project subscription-manager, version 1.11.X, document keys
-#: src/subscriptions-view.jsx:298
-msgid "Not registered"
-msgstr "등록되어 있지 않습니다"
-
-# translation auto-copied from project subscription-manager, version 1.11.X, document keys
-#: src/subscriptions-view.jsx:300 src/subscriptions-view.jsx:394
-msgid "Register"
-msgstr "등록"
-
-# translation auto-copied from project subscription-manager, version 1.11.X, document keys
-#: src/subscriptions-view.jsx:304
-msgid "Registered"
-msgstr "등록됨"
-
-#: src/subscriptions-view.jsx:310 src/subscriptions-client.js:433
-msgid "Unregistering"
-msgstr "등록 해제 중"
-
-#: src/subscriptions-view.jsx:310
-msgid "Unregister"
-msgstr "등록 해제"
-
-#: src/subscriptions-view.jsx:319
-msgid "Overview"
-msgstr "개요"
-
-# translation auto-copied from project subscription-manager, version 1.11.X, document keys
-#: src/subscriptions-view.jsx:331 src/subscriptions-register.jsx:108
-msgid "Organization"
-msgstr "조직"
-
-# translation auto-copied from project subscription-manager, version 1.11.X, document keys
-#: src/subscriptions-view.jsx:466
-msgid "Register System"
-msgstr "시스템 등록"
-
-#: src/subscriptions-view.jsx:507
-msgid "Updating"
-msgstr "최신화 중"
-
-#: src/subscriptions-view.jsx:508
-msgid "Retrieving subscription status..."
-msgstr "서브스크립션 상태 검색 중 ..."
-
-#: src/subscriptions-view.jsx:520
-msgid ""
-"The rhsm service is unavailable. Make sure subscription-manager is installed "
-"and try reloading the page."
-msgstr ""
-"rhsm 서비스를 사용 할 수 없습니다. subscription-manager가 설치되어 있는지 확"
-"인하고 해당 부분을 다시 불러오세요."
-
-# translation auto-copied from project subscription-manager, version 1.11.X, document keys
-#: src/subscriptions-view.jsx:521
-msgid "Unable to the reach the rhsm service."
-msgstr "rhsm 서버에 연결 할 수 없습니다."
-
-#: src/subscriptions-view.jsx:523
-msgid "Access denied"
-msgstr "접근 거부됨"
-
-#: src/subscriptions-view.jsx:524
-msgid "The current user isn't allowed to access system subscription status."
-msgstr "현재 사용자는 시스템 서브스크립션 상태에 접근 할 수 없습니다."
-
-#: src/subscriptions-view.jsx:526
-msgid "Unable to connect"
-msgstr "연결할 수 없습니다"
-
-#: src/subscriptions-view.jsx:528
-msgid ""
-"Couldn't get system subscription status. Please ensure subscription-manager "
-"is installed. Reported status: $0 ($1)"
-msgstr ""
-"시스템 서브스크립션 상태를 가져올 수 없습니다. subscription-manager가 설치되"
-"어 있는지 확인하세요. 보고된 상태: $0 ($1)"
 
 #: src/subscriptions-client.js:213
 msgid "'Organization' is required when using activation keys"
@@ -248,6 +74,10 @@ msgstr "설정 저장 중..."
 #: src/subscriptions-client.js:421
 msgid "Updating status ..."
 msgstr "상태 최신화 중 ..."
+
+#: src/subscriptions-client.js:433 src/subscriptions-view.jsx:310
+msgid "Unregistering"
+msgstr "등록 해제 중"
 
 #: src/subscriptions-client.js:454
 msgid "not-found"
@@ -398,6 +228,176 @@ msgstr "연결되지 않음"
 #: src/insights.jsx:506 src/subscriptions-register.jsx:71
 msgid "Insights"
 msgstr "Insights"
+
+#: src/subscriptions-view.jsx:39 src/subscriptions-view.jsx:119
+msgid "Product name"
+msgstr "제품 이름"
+
+# translation auto-copied from project subscription-manager, version 1.11.X, document keys
+#: src/subscriptions-view.jsx:53
+msgid "Subscribed"
+msgstr "등록됨"
+
+# translation auto-copied from project subscription-manager, version 1.11.X, document keys
+#: src/subscriptions-view.jsx:57
+msgid "Partially subscribed"
+msgstr "부분적으로 등록됨"
+
+# translation auto-copied from project subscription-manager, version 1.11.X, document keys
+#: src/subscriptions-view.jsx:59
+msgid "Partially subscribed ($0)"
+msgstr "부분적으로 등록됨 ($0)"
+
+# translation auto-copied from project subscription-manager, version 1.11.X, document keys
+#: src/subscriptions-view.jsx:63
+msgid "Not subscribed"
+msgstr "등록되지 않음"
+
+# translation auto-copied from project subscription-manager, version 1.11.X, document keys
+#: src/subscriptions-view.jsx:65
+msgid "Not subscribed ($0)"
+msgstr "등록되지 않음 ($0)"
+
+# translation auto-copied from project subscription-manager, version 1.11.X, document keys
+#: src/subscriptions-view.jsx:70
+msgid "Unknown status"
+msgstr "알 수 없는 상태"
+
+#: src/subscriptions-view.jsx:123
+msgid "Product ID"
+msgstr "제품 ID"
+
+# translation auto-copied from project subscription-manager, version 1.11.X, document keys
+#: src/subscriptions-view.jsx:127
+msgid "Version"
+msgstr "버전"
+
+# translation auto-copied from project subscription-manager, version 1.11.X, document keys
+#: src/subscriptions-view.jsx:131
+msgid "Arch"
+msgstr "구조"
+
+# translation auto-copied from project subscription-manager, version 1.11.X, document keys
+#: src/subscriptions-view.jsx:139 src/subscriptions-view.jsx:324
+msgid "Status"
+msgstr "상태"
+
+#: src/subscriptions-view.jsx:143
+msgid "Starts"
+msgstr "시작"
+
+#: src/subscriptions-view.jsx:147
+msgid "Ends"
+msgstr "종료"
+
+#: src/subscriptions-view.jsx:170 src/subscriptions-view.jsx:173
+msgid "Installed products"
+msgstr "설치된 제품"
+
+# translation auto-copied from project subscription-manager, version 1.11.X, document keys
+#: src/subscriptions-view.jsx:176
+msgid "No installed products detected"
+msgstr "설치된 제품이 감지되지 않았습니다"
+
+# translation auto-copied from project subscription-manager, version 1.11.X, document keys
+#: src/subscriptions-view.jsx:253
+msgid "Service level"
+msgstr "서버스 수준"
+
+# translation auto-copied from project subscription-manager, version 1.11.X, document keys
+#: src/subscriptions-view.jsx:258
+msgid "Usage"
+msgstr "사용법"
+
+#: src/subscriptions-view.jsx:263
+msgid "Role"
+msgstr "역할"
+
+#: src/subscriptions-view.jsx:268
+msgid "Add-ons"
+msgstr "애드온"
+
+#: src/subscriptions-view.jsx:278
+msgid "No system purpose attributes set"
+msgstr "시스템 목적 속성이 설정되지 않았습니다"
+
+#: src/subscriptions-view.jsx:287
+msgid "System purpose"
+msgstr "시스템 목적"
+
+# translation auto-copied from project subscription-manager, version 1.11.X, document keys
+#: src/subscriptions-view.jsx:298
+msgid "Not registered"
+msgstr "등록되어 있지 않습니다"
+
+# translation auto-copied from project subscription-manager, version 1.11.X, document keys
+#: src/subscriptions-view.jsx:300 src/subscriptions-view.jsx:394
+msgid "Register"
+msgstr "등록"
+
+# translation auto-copied from project subscription-manager, version 1.11.X, document keys
+#: src/subscriptions-view.jsx:304
+msgid "Registered"
+msgstr "등록됨"
+
+#: src/subscriptions-view.jsx:310
+msgid "Unregister"
+msgstr "등록 해제"
+
+#: src/subscriptions-view.jsx:319
+msgid "Overview"
+msgstr "개요"
+
+# translation auto-copied from project subscription-manager, version 1.11.X, document keys
+#: src/subscriptions-view.jsx:331 src/subscriptions-register.jsx:108
+msgid "Organization"
+msgstr "조직"
+
+# translation auto-copied from project subscription-manager, version 1.11.X, document keys
+#: src/subscriptions-view.jsx:466
+msgid "Register System"
+msgstr "시스템 등록"
+
+#: src/subscriptions-view.jsx:507
+msgid "Updating"
+msgstr "최신화 중"
+
+#: src/subscriptions-view.jsx:508
+msgid "Retrieving subscription status..."
+msgstr "서브스크립션 상태 검색 중 ..."
+
+#: src/subscriptions-view.jsx:520
+msgid ""
+"The rhsm service is unavailable. Make sure subscription-manager is installed "
+"and try reloading the page."
+msgstr ""
+"rhsm 서비스를 사용 할 수 없습니다. subscription-manager가 설치되어 있는지 확"
+"인하고 해당 부분을 다시 불러오세요."
+
+# translation auto-copied from project subscription-manager, version 1.11.X, document keys
+#: src/subscriptions-view.jsx:521
+msgid "Unable to the reach the rhsm service."
+msgstr "rhsm 서버에 연결 할 수 없습니다."
+
+#: src/subscriptions-view.jsx:523
+msgid "Access denied"
+msgstr "접근 거부됨"
+
+#: src/subscriptions-view.jsx:524
+msgid "The current user isn't allowed to access system subscription status."
+msgstr "현재 사용자는 시스템 서브스크립션 상태에 접근 할 수 없습니다."
+
+#: src/subscriptions-view.jsx:526
+msgid "Unable to connect"
+msgstr "연결할 수 없습니다"
+
+#: src/subscriptions-view.jsx:528
+msgid ""
+"Couldn't get system subscription status. Please ensure subscription-manager "
+"is installed. Reported status: $0 ($1)"
+msgstr ""
+"시스템 서브스크립션 상태를 가져올 수 없습니다. subscription-manager가 설치되"
+"어 있는지 확인하세요. 보고된 상태: $0 ($1)"
 
 #: src/subscriptions-register.jsx:45
 msgid "Proxy Location"

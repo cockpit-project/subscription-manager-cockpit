@@ -20,7 +20,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 12:09+0000\n"
+"POT-Creation-Date: 2026-12-14 18:00+0000\n"
 "PO-Revision-Date: 2026-05-07 03:59+0000\n"
 "Last-Translator: Bone NI <bounkirdni@gmail.com>\n"
 "Language-Team: Lao <https://translate.fedoraproject.org/projects/cockpit/"
@@ -36,173 +36,10 @@ msgstr ""
 msgid "Subscriptions"
 msgstr "ການສະໝັກໃຊ້ງານ"
 
-#: src/subscriptions-view.jsx:39 src/subscriptions-view.jsx:119
-msgid "Product name"
-msgstr "ຊື່ຜະລິດຕະພັນ"
-
-#: src/subscriptions-view.jsx:53
-msgid "Subscribed"
-msgstr "ສະໝັກໃຊ້ແລ້ວ"
-
-#: src/subscriptions-view.jsx:57
-msgid "Partially subscribed"
-msgstr "ສະໝັກໃຊ້ບາງສ່ວນ"
-
-#: src/subscriptions-view.jsx:59
-msgid "Partially subscribed ($0)"
-msgstr "ສະໝັກໃຊ້ບາງສ່ວນ ($0)"
-
-#: src/subscriptions-view.jsx:63
-msgid "Not subscribed"
-msgstr "ບໍ່ໄດ້ສະໝັກໃຊ້"
-
-#: src/subscriptions-view.jsx:65
-msgid "Not subscribed ($0)"
-msgstr "ບໍ່ໄດ້ສະໝັກໃຊ້ ($0)"
-
-#: src/subscriptions-view.jsx:70
-msgid "Unknown status"
-msgstr "ບໍ່ຮູ້ຈັກສະຖານະ"
-
-#: src/subscriptions-view.jsx:75 src/subscriptions-view.jsx:81
-#: src/subscriptions-client.js:34
+#: src/subscriptions-client.js:34 src/subscriptions-view.jsx:75
+#: src/subscriptions-view.jsx:81
 msgid "Unknown"
 msgstr "ບໍ່ຮູ້ຈັກ"
-
-#: src/subscriptions-view.jsx:123
-msgid "Product ID"
-msgstr "ໄອດີຜະລິດຕະພັນ"
-
-#: src/subscriptions-view.jsx:127
-msgid "Version"
-msgstr "ເວີຊັນ"
-
-#: src/subscriptions-view.jsx:131
-msgid "Arch"
-msgstr "ສະຖາປັດຕະຍະກຳ"
-
-#: src/subscriptions-view.jsx:139 src/subscriptions-view.jsx:324
-msgid "Status"
-msgstr "ສະຖານະ"
-
-#: src/subscriptions-view.jsx:143
-msgid "Starts"
-msgstr "ເລີ່ມຕົ້ນ"
-
-#: src/subscriptions-view.jsx:147
-msgid "Ends"
-msgstr "ສິ້ນສຸດ"
-
-#: src/subscriptions-view.jsx:170 src/subscriptions-view.jsx:173
-msgid "Installed products"
-msgstr "ຜະລິດຕະພັນທີ່ຕິດຕັ້ງແລ້ວ"
-
-#: src/subscriptions-view.jsx:176
-msgid "No installed products detected"
-msgstr "ບໍ່ພົບຜະລິດຕະພັນທີ່ຕິດຕັ້ງແລ້ວ"
-
-#: src/subscriptions-view.jsx:253
-msgid "Service level"
-msgstr "ລະດັບການບໍລິການ"
-
-#: src/subscriptions-view.jsx:258
-msgid "Usage"
-msgstr "ການນຳໃຊ້"
-
-#: src/subscriptions-view.jsx:263
-msgid "Role"
-msgstr "ບົດບາດ"
-
-#: src/subscriptions-view.jsx:268
-msgid "Add-ons"
-msgstr "ສ່ວນເສີມ"
-
-#: src/subscriptions-view.jsx:278
-msgid "No system purpose attributes set"
-msgstr "ບໍ່ມີການກຳນົດຄຸນລັກສະນະຈຸດປະສົງຂອງລະບົບ"
-
-#: src/subscriptions-view.jsx:287
-msgid "System purpose"
-msgstr "ຈຸດປະສົງຂອງລະບົບ"
-
-#: src/subscriptions-view.jsx:298
-msgid "Not registered"
-msgstr "ບໍ່ໄດ້ລົງທະບຽນ"
-
-#: src/subscriptions-view.jsx:300 src/subscriptions-view.jsx:394
-msgid "Register"
-msgstr "ລົງທະບຽນ"
-
-#: src/subscriptions-view.jsx:304
-msgid "Registered"
-msgstr "ລົງທະບຽນແລ້ວ"
-
-#: src/subscriptions-view.jsx:310 src/subscriptions-client.js:433
-msgid "Unregistering"
-msgstr "ກຳລັງຍົກເລີກການລົງທະບຽນ"
-
-#: src/subscriptions-view.jsx:310
-msgid "Unregister"
-msgstr "ຍົກເລີກການລົງທະບຽນ"
-
-#: src/subscriptions-view.jsx:319
-msgid "Overview"
-msgstr "ພາບລວມ"
-
-#: src/subscriptions-view.jsx:331 src/subscriptions-register.jsx:108
-msgid "Organization"
-msgstr "ອົງກອນ"
-
-#: src/subscriptions-view.jsx:466
-msgid "Register System"
-msgstr "ລົງທະບຽນລະບົບ"
-
-#: src/subscriptions-view.jsx:507
-msgid "Updating"
-msgstr "ກຳລັງອັບເດດ"
-
-#: src/subscriptions-view.jsx:508
-msgid "Retrieving subscription status..."
-msgstr "ກຳລັງດຶງຂໍ້ມູນສະຖານະການສະໝັກໃຊ້ງານ..."
-
-#: src/subscriptions-view.jsx:520
-#, fuzzy
-#| msgid ""
-#| "The rhsm service is unavailable. Make sure subscription-manager is "
-#| "installed and try reloading the page. Additionally, make sure that you "
-#| "have checked the 'Reuse my password for privileged tasks' checkbox on the "
-#| "login page."
-msgid ""
-"The rhsm service is unavailable. Make sure subscription-manager is installed "
-"and try reloading the page."
-msgstr ""
-"ບໍລິການ rhsm ບໍ່ພ້ອມໃຊ້ງານ. ກວດສອບໃຫ້ແນ່ໃຈວ່າໄດ້ຕິດຕັ້ງ subscription-manager ແລ້ວ ແລະ "
-"ລອງໂຫຼດໜ້າຄືນໃໝ່. ນອກຈາກນັ້ນ, ໃຫ້ກວດສອບວ່າທ່ານໄດ້ໝາຍເອົາ 'Reuse my password for "
-"privileged tasks' ໃນໜ້າລົງຊື່ເຂົ້າໃຊ້ແລ້ວ."
-
-#: src/subscriptions-view.jsx:521
-msgid "Unable to the reach the rhsm service."
-msgstr "ບໍ່ສາມາດເຂົ້າເຖິງບໍລິການ rhsm ໄດ້."
-
-#: src/subscriptions-view.jsx:523
-msgid "Access denied"
-msgstr "ຖືກປະຕິເສດການເຂົ້າເຖິງ"
-
-#: src/subscriptions-view.jsx:524
-msgid "The current user isn't allowed to access system subscription status."
-msgstr "ຜູ້ໃຊ້ປະຈຸບັນບໍ່ໄດ້ຮັບອະນຸຍາດໃຫ້ເຂົ້າເຖິງສະຖານະການສະໝັກໃຊ້ຂອງລະບົບ."
-
-#: src/subscriptions-view.jsx:526
-msgid "Unable to connect"
-msgstr "ບໍ່ສາມາດເຊື່ອມຕໍ່ໄດ້"
-
-#: src/subscriptions-view.jsx:528
-msgid ""
-"Couldn't get system subscription status. Please ensure subscription-manager "
-"is installed. Reported status: $0 ($1)"
-msgstr ""
-"ບໍ່ສາມາດດຶງຂໍ້ມູນສະຖານະການສະໝັກໃຊ້ຂອງລະບົບໄດ້. ກະລຸນາກວດສອບໃຫ້ແນ່ໃຈວ່າໄດ້ຕິດຕັ້ງ subscription-"
-"manager ແລ້ວ. ສະຖານະທີ່ລາຍງານ: $0 ($1)"
 
 #: src/subscriptions-client.js:213
 msgid "'Organization' is required when using activation keys"
@@ -243,6 +80,10 @@ msgstr "ກຳລັງບັນທຶກການກຳນົດຄ່າ ..."
 #: src/subscriptions-client.js:421
 msgid "Updating status ..."
 msgstr "ກຳລັງອັບເດດສະຖານະ ..."
+
+#: src/subscriptions-client.js:433 src/subscriptions-view.jsx:310
+msgid "Unregistering"
+msgstr "ກຳລັງຍົກເລີກການລົງທະບຽນ"
 
 #: src/subscriptions-client.js:454
 msgid "not-found"
@@ -391,6 +232,165 @@ msgstr "ບໍ່ໄດ້ເຊື່ອມຕໍ່"
 #: src/insights.jsx:506 src/subscriptions-register.jsx:71
 msgid "Insights"
 msgstr "Insights"
+
+#: src/subscriptions-view.jsx:39 src/subscriptions-view.jsx:119
+msgid "Product name"
+msgstr "ຊື່ຜະລິດຕະພັນ"
+
+#: src/subscriptions-view.jsx:53
+msgid "Subscribed"
+msgstr "ສະໝັກໃຊ້ແລ້ວ"
+
+#: src/subscriptions-view.jsx:57
+msgid "Partially subscribed"
+msgstr "ສະໝັກໃຊ້ບາງສ່ວນ"
+
+#: src/subscriptions-view.jsx:59
+msgid "Partially subscribed ($0)"
+msgstr "ສະໝັກໃຊ້ບາງສ່ວນ ($0)"
+
+#: src/subscriptions-view.jsx:63
+msgid "Not subscribed"
+msgstr "ບໍ່ໄດ້ສະໝັກໃຊ້"
+
+#: src/subscriptions-view.jsx:65
+msgid "Not subscribed ($0)"
+msgstr "ບໍ່ໄດ້ສະໝັກໃຊ້ ($0)"
+
+#: src/subscriptions-view.jsx:70
+msgid "Unknown status"
+msgstr "ບໍ່ຮູ້ຈັກສະຖານະ"
+
+#: src/subscriptions-view.jsx:123
+msgid "Product ID"
+msgstr "ໄອດີຜະລິດຕະພັນ"
+
+#: src/subscriptions-view.jsx:127
+msgid "Version"
+msgstr "ເວີຊັນ"
+
+#: src/subscriptions-view.jsx:131
+msgid "Arch"
+msgstr "ສະຖາປັດຕະຍະກຳ"
+
+#: src/subscriptions-view.jsx:139 src/subscriptions-view.jsx:324
+msgid "Status"
+msgstr "ສະຖານະ"
+
+#: src/subscriptions-view.jsx:143
+msgid "Starts"
+msgstr "ເລີ່ມຕົ້ນ"
+
+#: src/subscriptions-view.jsx:147
+msgid "Ends"
+msgstr "ສິ້ນສຸດ"
+
+#: src/subscriptions-view.jsx:170 src/subscriptions-view.jsx:173
+msgid "Installed products"
+msgstr "ຜະລິດຕະພັນທີ່ຕິດຕັ້ງແລ້ວ"
+
+#: src/subscriptions-view.jsx:176
+msgid "No installed products detected"
+msgstr "ບໍ່ພົບຜະລິດຕະພັນທີ່ຕິດຕັ້ງແລ້ວ"
+
+#: src/subscriptions-view.jsx:253
+msgid "Service level"
+msgstr "ລະດັບການບໍລິການ"
+
+#: src/subscriptions-view.jsx:258
+msgid "Usage"
+msgstr "ການນຳໃຊ້"
+
+#: src/subscriptions-view.jsx:263
+msgid "Role"
+msgstr "ບົດບາດ"
+
+#: src/subscriptions-view.jsx:268
+msgid "Add-ons"
+msgstr "ສ່ວນເສີມ"
+
+#: src/subscriptions-view.jsx:278
+msgid "No system purpose attributes set"
+msgstr "ບໍ່ມີການກຳນົດຄຸນລັກສະນະຈຸດປະສົງຂອງລະບົບ"
+
+#: src/subscriptions-view.jsx:287
+msgid "System purpose"
+msgstr "ຈຸດປະສົງຂອງລະບົບ"
+
+#: src/subscriptions-view.jsx:298
+msgid "Not registered"
+msgstr "ບໍ່ໄດ້ລົງທະບຽນ"
+
+#: src/subscriptions-view.jsx:300 src/subscriptions-view.jsx:394
+msgid "Register"
+msgstr "ລົງທະບຽນ"
+
+#: src/subscriptions-view.jsx:304
+msgid "Registered"
+msgstr "ລົງທະບຽນແລ້ວ"
+
+#: src/subscriptions-view.jsx:310
+msgid "Unregister"
+msgstr "ຍົກເລີກການລົງທະບຽນ"
+
+#: src/subscriptions-view.jsx:319
+msgid "Overview"
+msgstr "ພາບລວມ"
+
+#: src/subscriptions-view.jsx:331 src/subscriptions-register.jsx:108
+msgid "Organization"
+msgstr "ອົງກອນ"
+
+#: src/subscriptions-view.jsx:466
+msgid "Register System"
+msgstr "ລົງທະບຽນລະບົບ"
+
+#: src/subscriptions-view.jsx:507
+msgid "Updating"
+msgstr "ກຳລັງອັບເດດ"
+
+#: src/subscriptions-view.jsx:508
+msgid "Retrieving subscription status..."
+msgstr "ກຳລັງດຶງຂໍ້ມູນສະຖານະການສະໝັກໃຊ້ງານ..."
+
+#: src/subscriptions-view.jsx:520
+#, fuzzy
+#| msgid ""
+#| "The rhsm service is unavailable. Make sure subscription-manager is "
+#| "installed and try reloading the page. Additionally, make sure that you "
+#| "have checked the 'Reuse my password for privileged tasks' checkbox on the "
+#| "login page."
+msgid ""
+"The rhsm service is unavailable. Make sure subscription-manager is installed "
+"and try reloading the page."
+msgstr ""
+"ບໍລິການ rhsm ບໍ່ພ້ອມໃຊ້ງານ. ກວດສອບໃຫ້ແນ່ໃຈວ່າໄດ້ຕິດຕັ້ງ subscription-manager ແລ້ວ ແລະ "
+"ລອງໂຫຼດໜ້າຄືນໃໝ່. ນອກຈາກນັ້ນ, ໃຫ້ກວດສອບວ່າທ່ານໄດ້ໝາຍເອົາ 'Reuse my password for "
+"privileged tasks' ໃນໜ້າລົງຊື່ເຂົ້າໃຊ້ແລ້ວ."
+
+#: src/subscriptions-view.jsx:521
+msgid "Unable to the reach the rhsm service."
+msgstr "ບໍ່ສາມາດເຂົ້າເຖິງບໍລິການ rhsm ໄດ້."
+
+#: src/subscriptions-view.jsx:523
+msgid "Access denied"
+msgstr "ຖືກປະຕິເສດການເຂົ້າເຖິງ"
+
+#: src/subscriptions-view.jsx:524
+msgid "The current user isn't allowed to access system subscription status."
+msgstr "ຜູ້ໃຊ້ປະຈຸບັນບໍ່ໄດ້ຮັບອະນຸຍາດໃຫ້ເຂົ້າເຖິງສະຖານະການສະໝັກໃຊ້ຂອງລະບົບ."
+
+#: src/subscriptions-view.jsx:526
+msgid "Unable to connect"
+msgstr "ບໍ່ສາມາດເຊື່ອມຕໍ່ໄດ້"
+
+#: src/subscriptions-view.jsx:528
+msgid ""
+"Couldn't get system subscription status. Please ensure subscription-manager "
+"is installed. Reported status: $0 ($1)"
+msgstr ""
+"ບໍ່ສາມາດດຶງຂໍ້ມູນສະຖານະການສະໝັກໃຊ້ຂອງລະບົບໄດ້. ກະລຸນາກວດສອບໃຫ້ແນ່ໃຈວ່າໄດ້ຕິດຕັ້ງ subscription-"
+"manager ແລ້ວ. ສະຖານະທີ່ລາຍງານ: $0 ($1)"
 
 #: src/subscriptions-register.jsx:45
 msgid "Proxy Location"

@@ -20,7 +20,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 12:09+0000\n"
+"POT-Creation-Date: 2026-12-14 18:00+0000\n"
 "PO-Revision-Date: 2026-11-12 16:18+0000\n"
 "Last-Translator: data informasi <mh1227330@gmail.com>\n"
 "Language-Team: Indonesian <https://translate.fedoraproject.org/projects/"
@@ -36,167 +36,10 @@ msgstr ""
 msgid "Subscriptions"
 msgstr "Langganan"
 
-#: src/subscriptions-view.jsx:39 src/subscriptions-view.jsx:119
-msgid "Product name"
-msgstr "Nama produk"
-
-#: src/subscriptions-view.jsx:53
-msgid "Subscribed"
-msgstr "Berlangganan"
-
-#: src/subscriptions-view.jsx:57
-msgid "Partially subscribed"
-msgstr "Berlangganan sebagian"
-
-#: src/subscriptions-view.jsx:59
-msgid "Partially subscribed ($0)"
-msgstr "Berlangganan sebagian ($0)"
-
-#: src/subscriptions-view.jsx:63
-msgid "Not subscribed"
-msgstr "Tidak berlangganan"
-
-#: src/subscriptions-view.jsx:65
-msgid "Not subscribed ($0)"
-msgstr "Tidak berlangganan ($0)"
-
-#: src/subscriptions-view.jsx:70
-msgid "Unknown status"
-msgstr "Status tidak diketahui"
-
-#: src/subscriptions-view.jsx:75 src/subscriptions-view.jsx:81
-#: src/subscriptions-client.js:34
+#: src/subscriptions-client.js:34 src/subscriptions-view.jsx:75
+#: src/subscriptions-view.jsx:81
 msgid "Unknown"
 msgstr "Tidak diketahui"
-
-#: src/subscriptions-view.jsx:123
-msgid "Product ID"
-msgstr "ID Produk"
-
-#: src/subscriptions-view.jsx:127
-msgid "Version"
-msgstr "Versi"
-
-#: src/subscriptions-view.jsx:131
-msgid "Arch"
-msgstr "Arsitektur"
-
-#: src/subscriptions-view.jsx:139 src/subscriptions-view.jsx:324
-msgid "Status"
-msgstr "Status"
-
-#: src/subscriptions-view.jsx:143
-msgid "Starts"
-msgstr "Mulai"
-
-#: src/subscriptions-view.jsx:147
-msgid "Ends"
-msgstr "Berakhir"
-
-#: src/subscriptions-view.jsx:170 src/subscriptions-view.jsx:173
-msgid "Installed products"
-msgstr "Produk yang terpasang"
-
-#: src/subscriptions-view.jsx:176
-msgid "No installed products detected"
-msgstr "Tidak terdeteksi produk terpasang"
-
-#: src/subscriptions-view.jsx:253
-msgid "Service level"
-msgstr "Tingkat layanan"
-
-#: src/subscriptions-view.jsx:258
-msgid "Usage"
-msgstr "Penggunaan"
-
-#: src/subscriptions-view.jsx:263
-msgid "Role"
-msgstr "Peran"
-
-#: src/subscriptions-view.jsx:268
-msgid "Add-ons"
-msgstr "Add-on"
-
-#: src/subscriptions-view.jsx:278
-msgid "No system purpose attributes set"
-msgstr "Tidak ada atribut tujuan sistem yang disetel"
-
-#: src/subscriptions-view.jsx:287
-msgid "System purpose"
-msgstr "Tujuan sistem"
-
-#: src/subscriptions-view.jsx:298
-msgid "Not registered"
-msgstr "Tidak terdaftar"
-
-#: src/subscriptions-view.jsx:300 src/subscriptions-view.jsx:394
-msgid "Register"
-msgstr "Daftarkan"
-
-#: src/subscriptions-view.jsx:304
-msgid "Registered"
-msgstr "Terdaftar"
-
-#: src/subscriptions-view.jsx:310 src/subscriptions-client.js:433
-msgid "Unregistering"
-msgstr "Membatalkan pendaftaran"
-
-#: src/subscriptions-view.jsx:310
-msgid "Unregister"
-msgstr "Batalkan pendaftaran"
-
-#: src/subscriptions-view.jsx:319
-msgid "Overview"
-msgstr "Ringkasan"
-
-#: src/subscriptions-view.jsx:331 src/subscriptions-register.jsx:108
-msgid "Organization"
-msgstr "Organisasi"
-
-#: src/subscriptions-view.jsx:466
-msgid "Register System"
-msgstr "Daftarkan Sistem"
-
-#: src/subscriptions-view.jsx:507
-msgid "Updating"
-msgstr "Memperbarui"
-
-#: src/subscriptions-view.jsx:508
-msgid "Retrieving subscription status..."
-msgstr "Mengambil status langganan..."
-
-#: src/subscriptions-view.jsx:520
-msgid ""
-"The rhsm service is unavailable. Make sure subscription-manager is installed "
-"and try reloading the page."
-msgstr ""
-"Layanan rhsm tidak tersedia. Pastikan subscription-manager telah terpasang "
-"dan coba muat ulang halaman ini."
-
-#: src/subscriptions-view.jsx:521
-msgid "Unable to the reach the rhsm service."
-msgstr "Tidak dapat menjangkau layanan rhsm."
-
-#: src/subscriptions-view.jsx:523
-msgid "Access denied"
-msgstr "Akses ditolak"
-
-#: src/subscriptions-view.jsx:524
-msgid "The current user isn't allowed to access system subscription status."
-msgstr ""
-"Pengguna saat ini tidak diizinkan untuk mengakses status langganan sistem."
-
-#: src/subscriptions-view.jsx:526
-msgid "Unable to connect"
-msgstr "Tidak dapat terhubung"
-
-#: src/subscriptions-view.jsx:528
-msgid ""
-"Couldn't get system subscription status. Please ensure subscription-manager "
-"is installed. Reported status: $0 ($1)"
-msgstr ""
-"Tidak dapat memperoleh status langganan sistem. Pastikan subscription-"
-"manager terpasang. Status yang dilaporkan: $0 ($1)"
 
 #: src/subscriptions-client.js:213
 msgid "'Organization' is required when using activation keys"
@@ -237,6 +80,10 @@ msgstr "Menyimpan konfigurasi ..."
 #: src/subscriptions-client.js:421
 msgid "Updating status ..."
 msgstr "Memperbarui status ..."
+
+#: src/subscriptions-client.js:433 src/subscriptions-view.jsx:310
+msgid "Unregistering"
+msgstr "Membatalkan pendaftaran"
 
 #: src/subscriptions-client.js:454
 msgid "not-found"
@@ -386,6 +233,159 @@ msgstr "Tidak terhubung"
 #: src/insights.jsx:506 src/subscriptions-register.jsx:71
 msgid "Insights"
 msgstr "Insights"
+
+#: src/subscriptions-view.jsx:39 src/subscriptions-view.jsx:119
+msgid "Product name"
+msgstr "Nama produk"
+
+#: src/subscriptions-view.jsx:53
+msgid "Subscribed"
+msgstr "Berlangganan"
+
+#: src/subscriptions-view.jsx:57
+msgid "Partially subscribed"
+msgstr "Berlangganan sebagian"
+
+#: src/subscriptions-view.jsx:59
+msgid "Partially subscribed ($0)"
+msgstr "Berlangganan sebagian ($0)"
+
+#: src/subscriptions-view.jsx:63
+msgid "Not subscribed"
+msgstr "Tidak berlangganan"
+
+#: src/subscriptions-view.jsx:65
+msgid "Not subscribed ($0)"
+msgstr "Tidak berlangganan ($0)"
+
+#: src/subscriptions-view.jsx:70
+msgid "Unknown status"
+msgstr "Status tidak diketahui"
+
+#: src/subscriptions-view.jsx:123
+msgid "Product ID"
+msgstr "ID Produk"
+
+#: src/subscriptions-view.jsx:127
+msgid "Version"
+msgstr "Versi"
+
+#: src/subscriptions-view.jsx:131
+msgid "Arch"
+msgstr "Arsitektur"
+
+#: src/subscriptions-view.jsx:139 src/subscriptions-view.jsx:324
+msgid "Status"
+msgstr "Status"
+
+#: src/subscriptions-view.jsx:143
+msgid "Starts"
+msgstr "Mulai"
+
+#: src/subscriptions-view.jsx:147
+msgid "Ends"
+msgstr "Berakhir"
+
+#: src/subscriptions-view.jsx:170 src/subscriptions-view.jsx:173
+msgid "Installed products"
+msgstr "Produk yang terpasang"
+
+#: src/subscriptions-view.jsx:176
+msgid "No installed products detected"
+msgstr "Tidak terdeteksi produk terpasang"
+
+#: src/subscriptions-view.jsx:253
+msgid "Service level"
+msgstr "Tingkat layanan"
+
+#: src/subscriptions-view.jsx:258
+msgid "Usage"
+msgstr "Penggunaan"
+
+#: src/subscriptions-view.jsx:263
+msgid "Role"
+msgstr "Peran"
+
+#: src/subscriptions-view.jsx:268
+msgid "Add-ons"
+msgstr "Add-on"
+
+#: src/subscriptions-view.jsx:278
+msgid "No system purpose attributes set"
+msgstr "Tidak ada atribut tujuan sistem yang disetel"
+
+#: src/subscriptions-view.jsx:287
+msgid "System purpose"
+msgstr "Tujuan sistem"
+
+#: src/subscriptions-view.jsx:298
+msgid "Not registered"
+msgstr "Tidak terdaftar"
+
+#: src/subscriptions-view.jsx:300 src/subscriptions-view.jsx:394
+msgid "Register"
+msgstr "Daftarkan"
+
+#: src/subscriptions-view.jsx:304
+msgid "Registered"
+msgstr "Terdaftar"
+
+#: src/subscriptions-view.jsx:310
+msgid "Unregister"
+msgstr "Batalkan pendaftaran"
+
+#: src/subscriptions-view.jsx:319
+msgid "Overview"
+msgstr "Ringkasan"
+
+#: src/subscriptions-view.jsx:331 src/subscriptions-register.jsx:108
+msgid "Organization"
+msgstr "Organisasi"
+
+#: src/subscriptions-view.jsx:466
+msgid "Register System"
+msgstr "Daftarkan Sistem"
+
+#: src/subscriptions-view.jsx:507
+msgid "Updating"
+msgstr "Memperbarui"
+
+#: src/subscriptions-view.jsx:508
+msgid "Retrieving subscription status..."
+msgstr "Mengambil status langganan..."
+
+#: src/subscriptions-view.jsx:520
+msgid ""
+"The rhsm service is unavailable. Make sure subscription-manager is installed "
+"and try reloading the page."
+msgstr ""
+"Layanan rhsm tidak tersedia. Pastikan subscription-manager telah terpasang "
+"dan coba muat ulang halaman ini."
+
+#: src/subscriptions-view.jsx:521
+msgid "Unable to the reach the rhsm service."
+msgstr "Tidak dapat menjangkau layanan rhsm."
+
+#: src/subscriptions-view.jsx:523
+msgid "Access denied"
+msgstr "Akses ditolak"
+
+#: src/subscriptions-view.jsx:524
+msgid "The current user isn't allowed to access system subscription status."
+msgstr ""
+"Pengguna saat ini tidak diizinkan untuk mengakses status langganan sistem."
+
+#: src/subscriptions-view.jsx:526
+msgid "Unable to connect"
+msgstr "Tidak dapat terhubung"
+
+#: src/subscriptions-view.jsx:528
+msgid ""
+"Couldn't get system subscription status. Please ensure subscription-manager "
+"is installed. Reported status: $0 ($1)"
+msgstr ""
+"Tidak dapat memperoleh status langganan sistem. Pastikan subscription-"
+"manager terpasang. Status yang dilaporkan: $0 ($1)"
 
 #: src/subscriptions-register.jsx:45
 msgid "Proxy Location"
