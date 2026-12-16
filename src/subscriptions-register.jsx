@@ -4,16 +4,20 @@
  * Copyright (C) 2016 Red Hat, Inc.
  */
 
-import React from "react";
+import React, { useState } from "react";
 
 import cockpit from "cockpit";
 
+import { Button } from "@patternfly/react-core/dist/esm/components/Button";
 import { Checkbox } from "@patternfly/react-core/dist/esm/components/Checkbox";
 import { Flex } from "@patternfly/react-core/dist/esm/layouts/Flex";
 import { Form, FormGroup } from "@patternfly/react-core/dist/esm/components/Form";
 import { FormSelect, FormSelectOption } from "@patternfly/react-core/dist/esm/components/FormSelect";
+import { InputGroup, InputGroupItem } from "@patternfly/react-core/dist/esm/components/InputGroup";
 import { Radio } from "@patternfly/react-core/dist/esm/components/Radio";
 import { TextInput } from "@patternfly/react-core/dist/esm/components/TextInput";
+import { EyeIcon } from "@patternfly/react-icons/dist/esm/icons/eye-icon";
+import { EyeSlashIcon } from "@patternfly/react-icons/dist/esm/icons/eye-slash-icon";
 
 import subscriptionsClient from './subscriptions-client';
 import * as Insights from './insights.jsx';
@@ -21,6 +25,33 @@ import * as Insights from './insights.jsx';
 import { fmt_to_fragments } from "utils";
 
 const _ = cockpit.gettext;
+
+const PasswordInput = ({ id, value, onChange }) => {
+    const [passwordHidden, setPasswordHidden] = useState(true);
+
+    return (
+        <InputGroup>
+            <InputGroupItem isFill>
+                <TextInput id={id}
+                    type={passwordHidden ? "password" : "text"}
+                    autoComplete="current-password"
+                    value={value}
+                    onChange={(_event, value) => onChange(value)}
+                />
+            </InputGroupItem>
+            <InputGroupItem>
+                <Button
+                    id={id + "-toggle"}
+                    variant="control"
+                    onClick={() => setPasswordHidden(!passwordHidden)}
+                    aria-label={passwordHidden ? _("Show password") : _("Hide password")}
+                >
+                    {passwordHidden ? <EyeIcon /> : <EyeSlashIcon />}
+                </Button>
+            </InputGroupItem>
+        </InputGroup>
+    );
+};
 
 /* Subscriptions: registration dialog body
  * Expected props:
@@ -57,11 +88,9 @@ class SubscriptionRegisterDialog extends React.Component {
                     </FormGroup>
 
                     <FormGroup fieldId="subscription-proxy-password" label={_("Proxy Password")}>
-                        <TextInput id="subscription-proxy-password"
-                            type="password"
-                            autoComplete="current-password"
+                        <PasswordInput id="subscription-proxy-password"
                             value={this.props.proxy_password}
-                            onChange={(_event, value) => this.props.onChange('proxy_password', value)}
+                            onChange={value => this.props.onChange('proxy_password', value)}
                         />
                     </FormGroup>
                 </>
@@ -98,11 +127,9 @@ class SubscriptionRegisterDialog extends React.Component {
                         />
                     </FormGroup>
                     <FormGroup fieldId="subscription-register-password" label={_("Password")}>
-                        <TextInput id="subscription-register-password"
-                            type="password"
-                            autoComplete="current-password"
+                        <PasswordInput id="subscription-register-password"
                             value={this.props.password}
-                            onChange={(_event, value) => this.props.onChange('password', value)}
+                            onChange={value => this.props.onChange('password', value)}
                         />
                     </FormGroup>
                     <FormGroup fieldId="subscription-register-org" label={_("Organization")}>
