@@ -20,7 +20,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 12:09+0000\n"
+"POT-Creation-Date: 2026-12-14 18:00+0000\n"
 "PO-Revision-Date: 2026-08-23 19:19+0000\n"
 "Last-Translator: Andi Chandler <andi@gowling.com>\n"
 "Language-Team: English (United Kingdom) <https://translate.fedoraproject.org/"
@@ -36,166 +36,10 @@ msgstr ""
 msgid "Subscriptions"
 msgstr "Subscriptions"
 
-#: src/subscriptions-view.jsx:39 src/subscriptions-view.jsx:119
-msgid "Product name"
-msgstr "Product name"
-
-#: src/subscriptions-view.jsx:53
-msgid "Subscribed"
-msgstr "Subscribed"
-
-#: src/subscriptions-view.jsx:57
-msgid "Partially subscribed"
-msgstr "Partially subscribed"
-
-#: src/subscriptions-view.jsx:59
-msgid "Partially subscribed ($0)"
-msgstr "Partially subscribed ($0)"
-
-#: src/subscriptions-view.jsx:63
-msgid "Not subscribed"
-msgstr "Not subscribed"
-
-#: src/subscriptions-view.jsx:65
-msgid "Not subscribed ($0)"
-msgstr "Not subscribed ($0)"
-
-#: src/subscriptions-view.jsx:70
-msgid "Unknown status"
-msgstr "Unknown status"
-
-#: src/subscriptions-view.jsx:75 src/subscriptions-view.jsx:81
-#: src/subscriptions-client.js:34
+#: src/subscriptions-client.js:34 src/subscriptions-view.jsx:75
+#: src/subscriptions-view.jsx:81
 msgid "Unknown"
 msgstr "Unknown"
-
-#: src/subscriptions-view.jsx:123
-msgid "Product ID"
-msgstr "Product ID"
-
-#: src/subscriptions-view.jsx:127
-msgid "Version"
-msgstr "Version"
-
-#: src/subscriptions-view.jsx:131
-msgid "Arch"
-msgstr "Arch"
-
-#: src/subscriptions-view.jsx:139 src/subscriptions-view.jsx:324
-msgid "Status"
-msgstr "Status"
-
-#: src/subscriptions-view.jsx:143
-msgid "Starts"
-msgstr "Starts"
-
-#: src/subscriptions-view.jsx:147
-msgid "Ends"
-msgstr "Ends"
-
-#: src/subscriptions-view.jsx:170 src/subscriptions-view.jsx:173
-msgid "Installed products"
-msgstr "Installed products"
-
-#: src/subscriptions-view.jsx:176
-msgid "No installed products detected"
-msgstr "No installed products detected"
-
-#: src/subscriptions-view.jsx:253
-msgid "Service level"
-msgstr "Service level"
-
-#: src/subscriptions-view.jsx:258
-msgid "Usage"
-msgstr "Usage"
-
-#: src/subscriptions-view.jsx:263
-msgid "Role"
-msgstr "Role"
-
-#: src/subscriptions-view.jsx:268
-msgid "Add-ons"
-msgstr "Add-ons"
-
-#: src/subscriptions-view.jsx:278
-msgid "No system purpose attributes set"
-msgstr "No system purpose attributes set"
-
-#: src/subscriptions-view.jsx:287
-msgid "System purpose"
-msgstr "System purpose"
-
-#: src/subscriptions-view.jsx:298
-msgid "Not registered"
-msgstr "Not registered"
-
-#: src/subscriptions-view.jsx:300 src/subscriptions-view.jsx:394
-msgid "Register"
-msgstr "Register"
-
-#: src/subscriptions-view.jsx:304
-msgid "Registered"
-msgstr "Registered"
-
-#: src/subscriptions-view.jsx:310 src/subscriptions-client.js:433
-msgid "Unregistering"
-msgstr "Unregistering"
-
-#: src/subscriptions-view.jsx:310
-msgid "Unregister"
-msgstr "Unregister"
-
-#: src/subscriptions-view.jsx:319
-msgid "Overview"
-msgstr "Overview"
-
-#: src/subscriptions-view.jsx:331 src/subscriptions-register.jsx:108
-msgid "Organization"
-msgstr "Organisation"
-
-#: src/subscriptions-view.jsx:466
-msgid "Register System"
-msgstr "Register System"
-
-#: src/subscriptions-view.jsx:507
-msgid "Updating"
-msgstr "Updating"
-
-#: src/subscriptions-view.jsx:508
-msgid "Retrieving subscription status..."
-msgstr "Retrieving subscription status..."
-
-#: src/subscriptions-view.jsx:520
-msgid ""
-"The rhsm service is unavailable. Make sure subscription-manager is installed "
-"and try reloading the page."
-msgstr ""
-"The rhsm service is unavailable. Make sure subscription-manager is installed "
-"and try reloading the page."
-
-#: src/subscriptions-view.jsx:521
-msgid "Unable to the reach the rhsm service."
-msgstr "Unable to the reach the rhsm service."
-
-#: src/subscriptions-view.jsx:523
-msgid "Access denied"
-msgstr "Access denied"
-
-#: src/subscriptions-view.jsx:524
-msgid "The current user isn't allowed to access system subscription status."
-msgstr "The current user isn't allowed to access system subscription status."
-
-#: src/subscriptions-view.jsx:526
-msgid "Unable to connect"
-msgstr "Unable to connect"
-
-#: src/subscriptions-view.jsx:528
-msgid ""
-"Couldn't get system subscription status. Please ensure subscription-manager "
-"is installed. Reported status: $0 ($1)"
-msgstr ""
-"Couldn't get system subscription status. Please ensure subscription-manager "
-"is installed. Reported status: $0 ($1)"
 
 #: src/subscriptions-client.js:213
 msgid "'Organization' is required when using activation keys"
@@ -236,6 +80,10 @@ msgstr "Saving configuration ..."
 #: src/subscriptions-client.js:421
 msgid "Updating status ..."
 msgstr "Updating status ..."
+
+#: src/subscriptions-client.js:433 src/subscriptions-view.jsx:310
+msgid "Unregistering"
+msgstr "Unregistering"
 
 #: src/subscriptions-client.js:454
 msgid "not-found"
@@ -386,6 +234,158 @@ msgstr "Not connected"
 #: src/insights.jsx:506 src/subscriptions-register.jsx:71
 msgid "Insights"
 msgstr "Insights"
+
+#: src/subscriptions-view.jsx:39 src/subscriptions-view.jsx:119
+msgid "Product name"
+msgstr "Product name"
+
+#: src/subscriptions-view.jsx:53
+msgid "Subscribed"
+msgstr "Subscribed"
+
+#: src/subscriptions-view.jsx:57
+msgid "Partially subscribed"
+msgstr "Partially subscribed"
+
+#: src/subscriptions-view.jsx:59
+msgid "Partially subscribed ($0)"
+msgstr "Partially subscribed ($0)"
+
+#: src/subscriptions-view.jsx:63
+msgid "Not subscribed"
+msgstr "Not subscribed"
+
+#: src/subscriptions-view.jsx:65
+msgid "Not subscribed ($0)"
+msgstr "Not subscribed ($0)"
+
+#: src/subscriptions-view.jsx:70
+msgid "Unknown status"
+msgstr "Unknown status"
+
+#: src/subscriptions-view.jsx:123
+msgid "Product ID"
+msgstr "Product ID"
+
+#: src/subscriptions-view.jsx:127
+msgid "Version"
+msgstr "Version"
+
+#: src/subscriptions-view.jsx:131
+msgid "Arch"
+msgstr "Arch"
+
+#: src/subscriptions-view.jsx:139 src/subscriptions-view.jsx:324
+msgid "Status"
+msgstr "Status"
+
+#: src/subscriptions-view.jsx:143
+msgid "Starts"
+msgstr "Starts"
+
+#: src/subscriptions-view.jsx:147
+msgid "Ends"
+msgstr "Ends"
+
+#: src/subscriptions-view.jsx:170 src/subscriptions-view.jsx:173
+msgid "Installed products"
+msgstr "Installed products"
+
+#: src/subscriptions-view.jsx:176
+msgid "No installed products detected"
+msgstr "No installed products detected"
+
+#: src/subscriptions-view.jsx:253
+msgid "Service level"
+msgstr "Service level"
+
+#: src/subscriptions-view.jsx:258
+msgid "Usage"
+msgstr "Usage"
+
+#: src/subscriptions-view.jsx:263
+msgid "Role"
+msgstr "Role"
+
+#: src/subscriptions-view.jsx:268
+msgid "Add-ons"
+msgstr "Add-ons"
+
+#: src/subscriptions-view.jsx:278
+msgid "No system purpose attributes set"
+msgstr "No system purpose attributes set"
+
+#: src/subscriptions-view.jsx:287
+msgid "System purpose"
+msgstr "System purpose"
+
+#: src/subscriptions-view.jsx:298
+msgid "Not registered"
+msgstr "Not registered"
+
+#: src/subscriptions-view.jsx:300 src/subscriptions-view.jsx:394
+msgid "Register"
+msgstr "Register"
+
+#: src/subscriptions-view.jsx:304
+msgid "Registered"
+msgstr "Registered"
+
+#: src/subscriptions-view.jsx:310
+msgid "Unregister"
+msgstr "Unregister"
+
+#: src/subscriptions-view.jsx:319
+msgid "Overview"
+msgstr "Overview"
+
+#: src/subscriptions-view.jsx:331 src/subscriptions-register.jsx:108
+msgid "Organization"
+msgstr "Organisation"
+
+#: src/subscriptions-view.jsx:466
+msgid "Register System"
+msgstr "Register System"
+
+#: src/subscriptions-view.jsx:507
+msgid "Updating"
+msgstr "Updating"
+
+#: src/subscriptions-view.jsx:508
+msgid "Retrieving subscription status..."
+msgstr "Retrieving subscription status..."
+
+#: src/subscriptions-view.jsx:520
+msgid ""
+"The rhsm service is unavailable. Make sure subscription-manager is installed "
+"and try reloading the page."
+msgstr ""
+"The rhsm service is unavailable. Make sure subscription-manager is installed "
+"and try reloading the page."
+
+#: src/subscriptions-view.jsx:521
+msgid "Unable to the reach the rhsm service."
+msgstr "Unable to the reach the rhsm service."
+
+#: src/subscriptions-view.jsx:523
+msgid "Access denied"
+msgstr "Access denied"
+
+#: src/subscriptions-view.jsx:524
+msgid "The current user isn't allowed to access system subscription status."
+msgstr "The current user isn't allowed to access system subscription status."
+
+#: src/subscriptions-view.jsx:526
+msgid "Unable to connect"
+msgstr "Unable to connect"
+
+#: src/subscriptions-view.jsx:528
+msgid ""
+"Couldn't get system subscription status. Please ensure subscription-manager "
+"is installed. Reported status: $0 ($1)"
+msgstr ""
+"Couldn't get system subscription status. Please ensure subscription-manager "
+"is installed. Reported status: $0 ($1)"
 
 #: src/subscriptions-register.jsx:45
 msgid "Proxy Location"
