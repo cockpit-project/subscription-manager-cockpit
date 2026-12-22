@@ -20,7 +20,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 18:00+0000\n"
+"POT-Creation-Date: 2026-12-21 09:43+0000\n"
 "PO-Revision-Date: 2026-05-16 16:59+0000\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <https://translate.fedoraproject.org/projects/"
@@ -37,64 +37,166 @@ msgstr ""
 msgid "Subscriptions"
 msgstr "Підписки"
 
-#: src/subscriptions-client.js:34 src/subscriptions-view.jsx:75
-#: src/subscriptions-view.jsx:81
+#: src/subscriptions-view.jsx:39 src/subscriptions-view.jsx:119
+msgid "Product name"
+msgstr "Назва продукту"
+
+#: src/subscriptions-view.jsx:53
+msgid "Subscribed"
+msgstr "Підписаний"
+
+#: src/subscriptions-view.jsx:57
+msgid "Partially subscribed"
+msgstr "Частково передплачено"
+
+#: src/subscriptions-view.jsx:59
+msgid "Partially subscribed ($0)"
+msgstr "Часткова передплата ($0)"
+
+#: src/subscriptions-view.jsx:63
+msgid "Not subscribed"
+msgstr "Не передплачено"
+
+#: src/subscriptions-view.jsx:65
+msgid "Not subscribed ($0)"
+msgstr "Не передплачено ($0)"
+
+#: src/subscriptions-view.jsx:70
+msgid "Unknown status"
+msgstr "Невідомий стан"
+
+#: src/subscriptions-view.jsx:75 src/subscriptions-view.jsx:81
+#: src/subscriptions-client.js:34
 msgid "Unknown"
 msgstr "Невідомо"
 
-#: src/subscriptions-client.js:213
-msgid "'Organization' is required when using activation keys"
-msgstr "При використанні ключів активації слід вказати «Organization»"
+#: src/subscriptions-view.jsx:123
+msgid "Product ID"
+msgstr "Ід. продукту"
 
-#: src/subscriptions-client.js:237
-msgid ""
-"Malformed server URL; IPv6 address syntax and hostname are mutually exclusive"
-msgstr ""
-"Помилкове форматування адреси сервера; не можна одночасно використовувати "
-"синтаксис адреси IPv6 і назву вузла"
+#: src/subscriptions-view.jsx:127
+msgid "Version"
+msgstr "Версія"
 
-#: src/subscriptions-client.js:272
-msgid ""
-"Malformed proxy URL; IPv6 address syntax and hostname are mutually exclusive"
-msgstr ""
-"Помилкове форматування адреси проксі-сервера; не можна одночасно "
-"використовувати синтаксис адреси IPv6 і назву вузла"
+#: src/subscriptions-view.jsx:131
+msgid "Arch"
+msgstr "Архітектура"
 
-#: src/subscriptions-client.js:308
-msgid "Starting registration service ..."
-msgstr "Запуск служби реєстрації…"
+#: src/subscriptions-view.jsx:139 src/subscriptions-view.jsx:324
+msgid "Status"
+msgstr "Стан"
 
-#: src/subscriptions-client.js:327
-msgid "Registering using activation key ..."
-msgstr "Реєстрація за допомогою ключа активації…"
+#: src/subscriptions-view.jsx:143
+msgid "Starts"
+msgstr "Починається"
 
-#: src/subscriptions-client.js:348
-msgid "Registering using username and password ..."
-msgstr "Реєстрація з використанням імені користувача і пароля…"
+#: src/subscriptions-view.jsx:147
+msgid "Ends"
+msgstr "Завершується"
 
-#: src/subscriptions-client.js:377
-msgid "Stopping registration service ..."
-msgstr "Зупинення служби реєстрації…"
+#: src/subscriptions-view.jsx:170 src/subscriptions-view.jsx:173
+msgid "Installed products"
+msgstr "Встановлені продукти"
 
-#: src/subscriptions-client.js:401
-msgid "Saving configuration ..."
-msgstr "Збереження налаштувань…"
+#: src/subscriptions-view.jsx:176
+msgid "No installed products detected"
+msgstr "Не виявлено встановлених продуктів"
 
-#: src/subscriptions-client.js:421
-msgid "Updating status ..."
-msgstr "Оновлюємо стан…"
+#: src/subscriptions-view.jsx:253
+msgid "Service level"
+msgstr "Рівень служби"
 
-#: src/subscriptions-client.js:433 src/subscriptions-view.jsx:310
+#: src/subscriptions-view.jsx:258
+msgid "Usage"
+msgstr "Використання"
+
+#: src/subscriptions-view.jsx:263
+msgid "Role"
+msgstr "Роль"
+
+#: src/subscriptions-view.jsx:268
+msgid "Add-ons"
+msgstr "Додатки"
+
+#: src/subscriptions-view.jsx:278
+msgid "No system purpose attributes set"
+msgstr "Не встановлено атрибутів призначення системи"
+
+#: src/subscriptions-view.jsx:287
+msgid "System purpose"
+msgstr "Мета системи"
+
+#: src/subscriptions-view.jsx:298
+msgid "Not registered"
+msgstr "Не зареєстровано"
+
+#: src/subscriptions-view.jsx:300 src/subscriptions-view.jsx:394
+msgid "Register"
+msgstr "Зареєструвати"
+
+#: src/subscriptions-view.jsx:304
+msgid "Registered"
+msgstr "Зареєстровано"
+
+#: src/subscriptions-view.jsx:310 src/subscriptions-client.js:433
 msgid "Unregistering"
 msgstr "Скасовуємо реєстрацію"
 
-#: src/subscriptions-client.js:454
-msgid "not-found"
-msgstr "не знайдено"
+#: src/subscriptions-view.jsx:310
+msgid "Unregister"
+msgstr "Знятись з реєстрації"
 
-#: src/subscriptions-client.js:490
-msgid "Corrupted JSON with status"
-msgstr "Пошкоджений JSON за станом"
+#: src/subscriptions-view.jsx:319
+msgid "Overview"
+msgstr "Огляд"
+
+#: src/subscriptions-view.jsx:331 src/subscriptions-register.jsx:135
+msgid "Organization"
+msgstr "Організація"
+
+#: src/subscriptions-view.jsx:466
+msgid "Register System"
+msgstr "Зареєструвати систему"
+
+#: src/subscriptions-view.jsx:507
+msgid "Updating"
+msgstr "Оновлення"
+
+#: src/subscriptions-view.jsx:508
+msgid "Retrieving subscription status..."
+msgstr "Отримання стану передплат…"
+
+#: src/subscriptions-view.jsx:520
+msgid ""
+"The rhsm service is unavailable. Make sure subscription-manager is installed "
+"and try reloading the page."
+msgstr ""
+"Служба rhsm недоступна. Переконайтеся, що встановлено subscription-manager, "
+"і спробуйте перезавантажити сторінку."
+
+#: src/subscriptions-view.jsx:521
+msgid "Unable to the reach the rhsm service."
+msgstr "Не вдалося встановити з'єднання зі службою rhsm."
+
+#: src/subscriptions-view.jsx:523
+msgid "Access denied"
+msgstr "Заборонено доступ"
+
+#: src/subscriptions-view.jsx:524
+msgid "The current user isn't allowed to access system subscription status."
+msgstr "Поточному користувачу заборонений доступ до стану передплати системи."
+
+#: src/subscriptions-view.jsx:526
+msgid "Unable to connect"
+msgstr "Не вдалось з'єднатись"
+
+#: src/subscriptions-view.jsx:528
+msgid ""
+"Couldn't get system subscription status. Please ensure subscription-manager "
+"is installed. Reported status: $0 ($1)"
+msgstr ""
+"Не вдалося отримати стан передплати системи. Будь ласка, переконайтеся, що "
+"встановлено subscription-manager. Повідомлення щодо стану: $0 ($1)"
 
 #: src/insights.jsx:76
 msgid "Error"
@@ -126,7 +228,7 @@ msgstr ""
 "та стабільності за допомогою Red Hat Insights — завдяки прогнозній аналітиці "
 "уникайте проблем і незапланованих простоїв у вашому середовищі Red Hat."
 
-#: src/insights.jsx:152 src/subscriptions-register.jsx:81
+#: src/insights.jsx:152 src/subscriptions-register.jsx:110
 msgid "The $0 package will be installed."
 msgstr "Пакунок $0 буде встановлено."
 
@@ -236,227 +338,137 @@ msgstr "З'єднано з Insights"
 msgid "Not connected"
 msgstr "Не з'єднано"
 
-#: src/insights.jsx:506 src/subscriptions-register.jsx:71
+#: src/insights.jsx:506 src/subscriptions-register.jsx:100
 msgid "Insights"
 msgstr "Огляди"
 
-#: src/subscriptions-view.jsx:39 src/subscriptions-view.jsx:119
-msgid "Product name"
-msgstr "Назва продукту"
+#: src/subscriptions-client.js:213
+msgid "'Organization' is required when using activation keys"
+msgstr "При використанні ключів активації слід вказати «Organization»"
 
-#: src/subscriptions-view.jsx:53
-msgid "Subscribed"
-msgstr "Підписаний"
-
-#: src/subscriptions-view.jsx:57
-msgid "Partially subscribed"
-msgstr "Частково передплачено"
-
-#: src/subscriptions-view.jsx:59
-msgid "Partially subscribed ($0)"
-msgstr "Часткова передплата ($0)"
-
-#: src/subscriptions-view.jsx:63
-msgid "Not subscribed"
-msgstr "Не передплачено"
-
-#: src/subscriptions-view.jsx:65
-msgid "Not subscribed ($0)"
-msgstr "Не передплачено ($0)"
-
-#: src/subscriptions-view.jsx:70
-msgid "Unknown status"
-msgstr "Невідомий стан"
-
-#: src/subscriptions-view.jsx:123
-msgid "Product ID"
-msgstr "Ід. продукту"
-
-#: src/subscriptions-view.jsx:127
-msgid "Version"
-msgstr "Версія"
-
-#: src/subscriptions-view.jsx:131
-msgid "Arch"
-msgstr "Архітектура"
-
-#: src/subscriptions-view.jsx:139 src/subscriptions-view.jsx:324
-msgid "Status"
-msgstr "Стан"
-
-#: src/subscriptions-view.jsx:143
-msgid "Starts"
-msgstr "Починається"
-
-#: src/subscriptions-view.jsx:147
-msgid "Ends"
-msgstr "Завершується"
-
-#: src/subscriptions-view.jsx:170 src/subscriptions-view.jsx:173
-msgid "Installed products"
-msgstr "Встановлені продукти"
-
-#: src/subscriptions-view.jsx:176
-msgid "No installed products detected"
-msgstr "Не виявлено встановлених продуктів"
-
-#: src/subscriptions-view.jsx:253
-msgid "Service level"
-msgstr "Рівень служби"
-
-#: src/subscriptions-view.jsx:258
-msgid "Usage"
-msgstr "Використання"
-
-#: src/subscriptions-view.jsx:263
-msgid "Role"
-msgstr "Роль"
-
-#: src/subscriptions-view.jsx:268
-msgid "Add-ons"
-msgstr "Додатки"
-
-#: src/subscriptions-view.jsx:278
-msgid "No system purpose attributes set"
-msgstr "Не встановлено атрибутів призначення системи"
-
-#: src/subscriptions-view.jsx:287
-msgid "System purpose"
-msgstr "Мета системи"
-
-#: src/subscriptions-view.jsx:298
-msgid "Not registered"
-msgstr "Не зареєстровано"
-
-#: src/subscriptions-view.jsx:300 src/subscriptions-view.jsx:394
-msgid "Register"
-msgstr "Зареєструвати"
-
-#: src/subscriptions-view.jsx:304
-msgid "Registered"
-msgstr "Зареєстровано"
-
-#: src/subscriptions-view.jsx:310
-msgid "Unregister"
-msgstr "Знятись з реєстрації"
-
-#: src/subscriptions-view.jsx:319
-msgid "Overview"
-msgstr "Огляд"
-
-#: src/subscriptions-view.jsx:331 src/subscriptions-register.jsx:108
-msgid "Organization"
-msgstr "Організація"
-
-#: src/subscriptions-view.jsx:466
-msgid "Register System"
-msgstr "Зареєструвати систему"
-
-#: src/subscriptions-view.jsx:507
-msgid "Updating"
-msgstr "Оновлення"
-
-#: src/subscriptions-view.jsx:508
-msgid "Retrieving subscription status..."
-msgstr "Отримання стану передплат…"
-
-#: src/subscriptions-view.jsx:520
+#: src/subscriptions-client.js:237
 msgid ""
-"The rhsm service is unavailable. Make sure subscription-manager is installed "
-"and try reloading the page."
+"Malformed server URL; IPv6 address syntax and hostname are mutually exclusive"
 msgstr ""
-"Служба rhsm недоступна. Переконайтеся, що встановлено subscription-manager, "
-"і спробуйте перезавантажити сторінку."
+"Помилкове форматування адреси сервера; не можна одночасно використовувати "
+"синтаксис адреси IPv6 і назву вузла"
 
-#: src/subscriptions-view.jsx:521
-msgid "Unable to the reach the rhsm service."
-msgstr "Не вдалося встановити з'єднання зі службою rhsm."
-
-#: src/subscriptions-view.jsx:523
-msgid "Access denied"
-msgstr "Заборонено доступ"
-
-#: src/subscriptions-view.jsx:524
-msgid "The current user isn't allowed to access system subscription status."
-msgstr "Поточному користувачу заборонений доступ до стану передплати системи."
-
-#: src/subscriptions-view.jsx:526
-msgid "Unable to connect"
-msgstr "Не вдалось з'єднатись"
-
-#: src/subscriptions-view.jsx:528
+#: src/subscriptions-client.js:272
 msgid ""
-"Couldn't get system subscription status. Please ensure subscription-manager "
-"is installed. Reported status: $0 ($1)"
+"Malformed proxy URL; IPv6 address syntax and hostname are mutually exclusive"
 msgstr ""
-"Не вдалося отримати стан передплати системи. Будь ласка, переконайтеся, що "
-"встановлено subscription-manager. Повідомлення щодо стану: $0 ($1)"
+"Помилкове форматування адреси проксі-сервера; не можна одночасно "
+"використовувати синтаксис адреси IPv6 і назву вузла"
 
-#: src/subscriptions-register.jsx:45
+#: src/subscriptions-client.js:308
+msgid "Starting registration service ..."
+msgstr "Запуск служби реєстрації…"
+
+#: src/subscriptions-client.js:327
+msgid "Registering using activation key ..."
+msgstr "Реєстрація за допомогою ключа активації…"
+
+#: src/subscriptions-client.js:348
+msgid "Registering using username and password ..."
+msgstr "Реєстрація з використанням імені користувача і пароля…"
+
+#: src/subscriptions-client.js:377
+msgid "Stopping registration service ..."
+msgstr "Зупинення служби реєстрації…"
+
+#: src/subscriptions-client.js:401
+msgid "Saving configuration ..."
+msgstr "Збереження налаштувань…"
+
+#: src/subscriptions-client.js:421
+msgid "Updating status ..."
+msgstr "Оновлюємо стан…"
+
+#: src/subscriptions-client.js:454
+msgid "not-found"
+msgstr "не знайдено"
+
+#: src/subscriptions-client.js:490
+msgid "Corrupted JSON with status"
+msgstr "Пошкоджений JSON за станом"
+
+#: src/subscriptions-register.jsx:47
+#, fuzzy
+#| msgid "Proxy Password"
+msgid "Show password"
+msgstr "Пароль до проксі"
+
+#: src/subscriptions-register.jsx:47
+#, fuzzy
+#| msgid "Password"
+msgid "Hide password"
+msgstr "Пароль"
+
+#: src/subscriptions-register.jsx:76
 msgid "Proxy Location"
 msgstr "Розташування проксі"
 
-#: src/subscriptions-register.jsx:47
+#: src/subscriptions-register.jsx:78
 msgid "hostname:port"
 msgstr "назва_вузла:порт"
 
-#: src/subscriptions-register.jsx:52
+#: src/subscriptions-register.jsx:83
 msgid "Proxy Username"
 msgstr "Користувач проксі"
 
-#: src/subscriptions-register.jsx:59
+#: src/subscriptions-register.jsx:90
 msgid "Proxy Password"
 msgstr "Пароль до проксі"
 
-#: src/subscriptions-register.jsx:74
+#: src/subscriptions-register.jsx:103
 msgid "Connect this system to $0."
 msgstr "З'єднати цю систему із $0."
 
-#: src/subscriptions-register.jsx:94
+#: src/subscriptions-register.jsx:123
 msgid "Username"
 msgstr "Користувач"
 
-#: src/subscriptions-register.jsx:100
+#: src/subscriptions-register.jsx:129
 msgid "Password"
 msgstr "Пароль"
 
-#: src/subscriptions-register.jsx:119
+#: src/subscriptions-register.jsx:146
 msgid "Activation Key"
 msgstr "Ключ активації"
 
-#: src/subscriptions-register.jsx:121
+#: src/subscriptions-register.jsx:148
 msgid "key_one,key_two"
 msgstr "ключ_один,ключ_два"
 
-#: src/subscriptions-register.jsx:125
+#: src/subscriptions-register.jsx:152
 msgid "Organization ID"
 msgstr "Ід. організації"
 
-#: src/subscriptions-register.jsx:136
+#: src/subscriptions-register.jsx:163
 msgid "Default"
 msgstr "Типовий"
 
-#: src/subscriptions-register.jsx:137
+#: src/subscriptions-register.jsx:164
 msgid "Custom URL"
 msgstr "Нетипова адреса"
 
-#: src/subscriptions-register.jsx:141
+#: src/subscriptions-register.jsx:168
 msgid "URL"
 msgstr "Адреса"
 
-#: src/subscriptions-register.jsx:152
+#: src/subscriptions-register.jsx:179
 msgid "Use proxy server"
 msgstr "Використовувати проксі-сервер"
 
-#: src/subscriptions-register.jsx:157
+#: src/subscriptions-register.jsx:184
 msgid "Method"
 msgstr "Метод"
 
-#: src/subscriptions-register.jsx:161
+#: src/subscriptions-register.jsx:188
 msgid "Account"
 msgstr "Обліковий запис"
 
-#: src/subscriptions-register.jsx:167
+#: src/subscriptions-register.jsx:194
 msgid "Activation key"
 msgstr "Ключ активації"
 
